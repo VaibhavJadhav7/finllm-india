@@ -1,0 +1,11 @@
+{
+  "appId": "com.finllm.india",
+  "appName": "FinLLM-India",
+  "webDir": "www",
+  "backgroundColor": "#5338e8",
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "backgroundColor": "#5338e8"
+  }
+}
