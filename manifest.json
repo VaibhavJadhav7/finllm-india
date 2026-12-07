@@ -1,0 +1,9 @@
+{
+  "name": "FinLLM-India \u2014 CA Law, Accounting, GST, AFM & Quant",
+  "short_name": "FinLLM-India",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#5338e8",
+  "description": "Grounded Indian Accounting Standards, Ind AS, Income-tax (61/25), CGST, Companies Act, ICAI SAs, AFM, GST Reco, Tally XML & Bank PDF to Excel."
+}
